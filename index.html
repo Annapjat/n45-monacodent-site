@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Monaco Dent — стоматология для всей семьи в Караганде</title>
+<meta name="description" content="Monaco Dent — семейная стоматология в мкр. Таугуль, Караганда. Дети и взрослые, каждый день 10:00–20:00. Запись в WhatsApp.">
+<meta property="og:title" content="Monaco Dent — стоматология для всей семьи в Караганде">
+<meta property="og:description" content="Детская и взрослая стоматология в мкр. Таугуль. 5,0 в 2ГИС. Запись в WhatsApp.">
+<meta property="og:image" content="https://annapjat.github.io/n45-monacodent-site/og.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#13243e; --navy2:#1d3558; --ink:#14202f; --muted:#4a5a6e;
+  --ice:#eef4fa; --paper:#ffffff; --line:#d9e3ee;
+  --crown:#e8b931; --wa:#0f7a40; --wa-d:#0b6234;
+  --r:20px; --sh:0 10px 30px rgba(19,36,62,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Onest,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+section{scroll-margin-top:76px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(28px,4.2vw,44px);font-weight:800;color:var(--navy)}
+.lead{color:var(--muted);font-size:18px;max-width:640px;margin-top:12px}
+.demo{background:var(--navy);color:#dfe8f3;text-align:center;font-size:15px;padding:7px 12px}
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;color:var(--navy);font-size:18px;white-space:nowrap}
+.brand img{width:40px;height:40px;border-radius:10px}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:16px}
+.nav a:hover{color:var(--navy)}
+.lang{display:flex;gap:2px;background:var(--ice);border-radius:10px;padding:3px;margin-left:auto}
+.nav+.lang{margin-left:0}
+.lang button{border:0;background:none;font:600 14px Onest,sans-serif;color:var(--muted);padding:7px 9px;border-radius:8px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--paper);color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:16px 24px;font:700 17px Onest,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s cubic-bezier(.2,.7,.3,1),background .2s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-d)}
+.btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--navy)}
+.btn svg{width:22px;height:22px;flex:none}
+.top .btn{padding:10px 16px;font-size:15px;border-radius:12px}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--ice),#fff 85%);padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:800;color:var(--navy)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.12s}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.hero .sub{font-size:19px;color:var(--muted);margin-top:18px;max-width:560px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--ink);font-size:16px}
+.trust b{color:var(--navy)}
+.stars{color:var(--crown);letter-spacing:1px}
+.hero-media{position:relative}
+.hero-photo{border-radius:28px;overflow:hidden;box-shadow:var(--sh);aspect-ratio:4/5;max-height:600px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform .2s linear}
+.tooth-card{position:absolute;left:-28px;bottom:28px;background:var(--paper);border-radius:22px;box-shadow:var(--sh);padding:16px 18px;display:flex;align-items:center;gap:14px;max-width:290px}
+.tooth-card p{font-size:15px;line-height:1.35;color:var(--muted)}
+.tooth-card p b{display:block;color:var(--navy);font-size:17px}
+#tooth{width:64px;height:72px;flex:none}
+#tooth .crown{transform-origin:50% 100%;animation:crown 2.4s cubic-bezier(.3,1.4,.5,1) .6s both}
+@keyframes crown{0%{transform:translateY(-38px) rotate(-14deg);opacity:0}55%{opacity:1}100%{transform:none;opacity:1}}
+#tooth .shine{animation:shine 4.5s ease-in-out 2.2s infinite}
+@keyframes shine{0%,70%{transform:translateX(-60px)}100%{transform:translateX(70px)}}
+#tooth .spark{transform-origin:center;transform-box:fill-box;animation:spark 4.5s ease-in-out 2.6s infinite;opacity:0}
+#tooth .spark.s2{animation-delay:3s}
+@keyframes spark{0%,72%,100%{opacity:0;transform:scale(.3)}82%{opacity:1;transform:scale(1)}}
+/* sections */
+.sec{padding:84px 0}
+.sec.alt{background:var(--ice)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.why .it{background:var(--paper);border-radius:var(--r);padding:24px;box-shadow:0 1px 0 var(--line)}
+.why .big{font-size:40px;font-weight:800;color:var(--navy);line-height:1}
+.why h3{font-size:19px;margin-top:10px;color:var(--navy)}
+.why p{color:var(--muted);font-size:16px;margin-top:6px}
+/* kids */
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.kids-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kids-photos img{border-radius:var(--r);aspect-ratio:3/4;object-fit:cover;width:100%}
+.kids-photos img:last-child{margin-top:40px}
+.steps-k{list-style:none;margin-top:24px;display:grid;gap:14px}
+.steps-k li{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;font-size:17px}
+.steps-k li i{font-style:normal;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.card{background:var(--paper);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line) inset;transition:transform .25s cubic-bezier(.2,.7,.3,1),box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.card h3{font-size:19px;color:var(--navy)}
+.card p{color:var(--muted);font-size:16px;flex:1}
+.card .price{font-weight:700;color:var(--ink);font-size:17px}
+.card .ask{font-weight:600;color:var(--wa-d);text-decoration:none;font-size:16px;margin-top:4px}
+.card .ask:hover{text-decoration:underline}
+.tag{font-size:15px;color:var(--navy2);font-weight:600}
+/* picker */
+.picker{background:var(--navy);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:36px}
+.picker h2{color:#fff}
+.picker .lead{color:#c9d6e6}
+.q{margin-bottom:18px}
+.q>span{display:block;font-weight:600;margin-bottom:10px;color:#dfe8f3}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{border:0;background:rgba(255,255,255,.1);color:#fff;font:500 16px Onest,sans-serif;padding:11px 16px;border-radius:12px;cursor:pointer;transition:background .2s,transform .15s}
+.opts button:hover{background:rgba(255,255,255,.18)}
+.opts button:active{transform:scale(.97)}
+.opts button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.picker input{width:100%;border:0;border-radius:12px;padding:14px 16px;font:16px Onest,sans-serif;margin-bottom:16px}
+.preview{font-size:15px;color:#c9d6e6;margin:4px 0 16px;min-height:1.5em}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;counter-reset:s}
+.steps div{padding:22px;border-radius:var(--r);background:var(--paper)}
+.steps b{display:block;font-size:44px;color:var(--navy2);font-weight:800;line-height:1}
+.steps h3{font-size:18px;margin-top:10px;color:var(--navy)}
+.steps p{color:var(--muted);font-size:16px;margin-top:4px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.gal button{border:0;padding:0;background:none;border-radius:var(--r);overflow:hidden;cursor:zoom-in;aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.gal button:hover img{transform:scale(1.05)}
+.lb{position:fixed;inset:0;background:rgba(10,18,32,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lb.on{display:flex;animation:fade .25s ease}
+.lb img{max-height:88vh;border-radius:16px}
+.lb button{position:absolute;top:16px;right:16px;border:0;background:#fff;border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+/* reviews */
+.rev{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--paper);border-radius:28px;padding:34px;box-shadow:var(--sh)}
+.rev .score{font-size:72px;font-weight:800;color:var(--navy);line-height:1}
+.rev p{color:var(--muted)}
+.rev h3{font-size:22px;color:var(--navy);margin-bottom:6px}
+/* faq */
+.faq{margin-top:30px;display:grid;gap:10px;max-width:860px}
+details{background:var(--paper);border-radius:16px;padding:0 22px;box-shadow:0 0 0 1px var(--line) inset}
+summary{cursor:pointer;list-style:none;padding:18px 30px 18px 0;font-weight:600;font-size:18px;color:var(--navy);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:14px;font-size:26px;font-weight:400;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 18px;color:var(--muted)}
+/* contacts */
+.cont{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.cont dl{display:grid;gap:16px;margin:24px 0}
+.cont dt{font-size:15px;color:var(--muted)}
+.cont dd{font-size:18px;font-weight:600;color:var(--navy)}
+.cont .links{display:flex;flex-wrap:wrap;gap:10px}
+.cont img{border-radius:28px;aspect-ratio:4/3;object-fit:cover;width:100%}
+footer{background:var(--navy);color:#c9d6e6;padding:36px 0 110px;font-size:15px}
+footer .wrap{display:grid;gap:10px}
+footer b{color:#fff}
+.mbar{display:none}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--crown);outline-offset:2px}
+@media (max-width:980px){
+  .nav{display:none}
+  .hero .wrap,.kids,.picker,.cont{grid-template-columns:1fr}
+  .why,.steps{grid-template-columns:1fr 1fr}
+  .svc{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .rev{grid-template-columns:1fr;text-align:left}
+  .tooth-card{left:12px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .top .btn{display:none}
+  .brand span{display:none}
+  .hero{padding:32px 0 44px}
+  .hero .wrap{gap:28px}
+  .hero .sub{font-size:17px}
+  .hero .cta .btn{width:100%}
+  .hero-photo{aspect-ratio:4/4.4}
+  .tooth-card{position:relative;left:auto;bottom:auto;margin:-48px 12px 0;max-width:none}
+  .sec{padding:56px 0}
+  .why,.steps,.svc{grid-template-columns:1fr}
+  .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+  .gal button{flex:0 0 82%;scroll-snap-align:start}
+  .picker{padding:26px 18px;border-radius:22px}
+  .rev{padding:24px}
+  .rev .score{font-size:56px}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);gap:10px}
+  .mbar .btn{flex:1;padding:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .hero-photo img{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo" data-i="demo">Демо-версия сайта, подготовлено Verba</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="Monaco Dent"><span>Monaco Dent</span></a>
+    <nav class="nav">
+      <a href="#uslugi" data-i="n1">Услуги</a><a href="#deti" data-i="n2">Детям</a><a href="#otzyvy" data-i="n3">Отзывы</a><a href="#kontakty" data-i="n4">Контакты</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык">
+      <button data-l="ru" aria-pressed="true">РУС</button><button data-l="kk" aria-pressed="false">ҚАЗ</button><button data-l="en" aria-pressed="false">ENG</button>
+    </div>
+    <a class="btn btn-wa wa" href="#" data-msg="m_main"><span data-i="b_wa_s">Записаться</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span class="ln"><span data-i="h1a">Стоматология</span></span><span class="ln"><span data-i="h1b">для всей семьи</span></span></h1>
+      <p class="sub" data-i="hsub">Лечим зубы детям и взрослым в Караганде, мкр. Таугуль. Врачи с опытом более 20 лет, детей знакомим с креслом заранее, без спешки и страха.</p>
+      <div class="cta">
+        <a class="btn btn-wa wa" href="#" data-msg="m_main"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg><span data-i="b_wa">Записаться в WhatsApp</span></a>
+        <a class="btn btn-ghost" href="#podbor" data-i="b_pick">Подобрать визит</a>
+      </div>
+      <div class="trust">
+        <span><span class="stars" aria-hidden="true">★★★★★</span> <b>5,0</b> <span data-i="t1">в 2ГИС · 55 отзывов</span></span>
+        <span><b data-i="t2b">Каждый день</b> 10:00–20:00</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="hero-photo"><img src="img/resepshn.jpg" alt="Ресепшен клиники Monaco Dent с логотипом" data-i-alt="alt_hero" id="heroimg"></div>
+      <div class="tooth-card">
+        <svg id="tooth" viewBox="0 0 64 72" aria-hidden="true">
+          <defs><clipPath id="tc"><path d="M14 30c0-9 7-12 12-10 3 1 5 1 6 1s3 0 6-1c5-2 12 1 12 10 0 7-2 11-4 18-2 8-3 18-8 18-4 0-3-12-6-12s-2 12-6 12c-5 0-6-10-8-18-2-7-4-11-4-18Z"/></clipPath></defs>
+          <path d="M14 30c0-9 7-12 12-10 3 1 5 1 6 1s3 0 6-1c5-2 12 1 12 10 0 7-2 11-4 18-2 8-3 18-8 18-4 0-3-12-6-12s-2 12-6 12c-5 0-6-10-8-18-2-7-4-11-4-18Z" fill="#fff" stroke="#13243e" stroke-width="2.5"/>
+          <g clip-path="url(#tc)"><rect class="shine" x="10" y="10" width="10" height="70" fill="#dbe9f7" transform="skewX(-20)"/></g>
+          <path class="crown" d="M20 16l3-10 5 6 4-8 4 8 5-6 3 10z" fill="#e8b931" stroke="#13243e" stroke-width="1.5" stroke-linejoin="round"/>
+          <path class="spark" d="M54 20l1.5 4 4 1.5-4 1.5L54 31l-1.5-4-4-1.5 4-1.5z" fill="#e8b931"/>
+          <path class="spark s2" d="M9 40l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="#13243e"/>
+        </svg>
+        <p><b data-i="tc_b">Детям без страха</b><span data-i="tc_p">Мультики над креслом и знакомство с врачом до лечения</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="pochemu">
+  <div class="wrap">
+    <h2 class="rv" data-i="why_h">Почему семьи выбирают Monaco Dent</h2>
+    <div class="why">
+      <div class="it rv"><div class="big">20+</div><h3 data-i="w1h">лет опыта врачей</h3><p data-i="w1p">Лечат, ставят пломбы, исправляют прикус и удаляют зубы.</p></div>
+      <div class="it rv"><div class="big">5,0</div><h3 data-i="w2h">в 2ГИС</h3><p data-i="w2p">55 отзывов пациентов: читайте их в нашей карточке.</p></div>
+      <div class="it rv"><div class="big">7/7</div><h3 data-i="w3h">каждый день</h3><p data-i="w3p">С 10:00 до 20:00, без выходных: удобно после работы и школы.</p></div>
+      <div class="it rv"><div class="big">1</div><h3 data-i="w4h">визит и снимок</h3><p data-i="w4p">Прицельный снимок зуба делаем на месте, не нужно ехать в другой кабинет.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="deti">
+  <div class="wrap kids">
+    <div class="kids-photos rv">
+      <img src="img/detskaya.jpg" alt="Детская зона ожидания с рисунками на стене" data-i-alt="alt_k1" loading="lazy">
+      <img src="img/multiki.jpg" alt="Кабинет: над креслом экран с мультфильмом" data-i-alt="alt_k2" loading="lazy">
+    </div>
+    <div class="rv">
+      <h2 data-i="k_h">Ребёнок не боится, потому что сначала знакомится</h2>
+      <p class="lead" data-i="k_p">Мы не торопимся с наркозом. Сначала адаптационный визит: малыш привыкает к кабинету, а лечим уже спокойно, с обычной анестезией.</p>
+      <ol class="steps-k">
+        <li><i>1</i><span data-i="k1">Трогает «волшебный воздушек» и инструменты в игре.</span></li>
+        <li><i>2</i><span data-i="k2">Смотрит любимый мультик на экране над креслом.</span></li>
+        <li><i>3</i><span data-i="k3">Привыкает к врачу, и лечение проходит спокойно.</span></li>
+      </ol>
+      <div class="cta" style="margin-top:26px"><a class="btn btn-wa wa" href="#" data-msg="m_kids"><span data-i="b_kids">Записать ребёнка на знакомство</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="uslugi">
+  <div class="wrap">
+    <h2 class="rv" data-i="s_h">Услуги</h2>
+    <p class="lead rv" data-i="s_p">Точную стоимость врач называет после осмотра. Спросите в WhatsApp, ответим.</p>
+    <div class="svc">
+      <div class="card rv" data-row="osmotr"><span class="tag" data-i="tg_all">Детям и взрослым</span><h3 data-f="name" data-i="c1h">Осмотр и консультация</h3><p data-i="c1p">Врач смотрит зубы, объясняет, что нужно лечить и в каком порядке.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c1" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="chistka"><span class="tag" data-i="tg_all">Детям и взрослым</span><h3 data-f="name" data-i="c2h">Профессиональная чистка в 3 этапа</h3><p data-i="c2p">Ультразвук снимает камень, Air Flow — налёт от кофе и чая, полировка делает эмаль гладкой. Весь комплекс за 1 час.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c2" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="karies"><span class="tag" data-i="tg_all">Детям и взрослым</span><h3 data-f="name" data-i="c3h">Лечение кариеса</h3><p data-i="c3p">Лечим кариес на молочных и постоянных зубах.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c3" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="molochnye"><span class="tag" data-i="tg_kid">Детям</span><h3 data-f="name" data-i="c4h">Лечение молочных зубов</h3><p data-i="c4p">Бережно, в игровой форме, с современной анестезией.</p><span class="price" data-f="price" data-i="c4pr">от 15 000 ₸</span><a class="ask wa" href="#" data-msg="m_c4" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="adaptaciya"><span class="tag" data-i="tg_kid">Детям</span><h3 data-f="name" data-i="c5h">Адаптационный визит</h3><p data-i="c5p">Знакомство с кабинетом и врачом до лечения для детей, которые боятся.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c5" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="prikus"><span class="tag" data-i="tg_all">Детям и взрослым</span><h3 data-f="name" data-i="c6h">Исправление прикуса</h3><p data-i="c6p">Подберём систему под вас и проведём на каждом этапе: от установки до результата.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c6" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="ortodont"><span class="tag" data-i="tg_kid">Детям</span><h3 data-f="name" data-i="c7h">Детский ортодонт</h3><p data-i="c7p">Следит, как растут зубы и челюсть, и вовремя исправляет прикус.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c7" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="hirurg"><span class="tag" data-i="tg_kid">Детям</span><h3 data-f="name" data-i="c8h">Детский стоматолог-хирург</h3><p data-i="c8p">Когда молочный зуб мешает постоянному или не выпадает сам.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c8" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="snimok"><span class="tag" data-i="tg_all">Детям и взрослым</span><h3 data-f="name" data-i="c9h">Прицельный снимок зуба</h3><p data-i="c9p">Делаем на месте, во время визита.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c9" data-i="ask">Спросить в WhatsApp →</a></div>
+      <div class="card rv" data-row="neotlozhka"><span class="tag" data-i="tg_kid">Детям</span><h3 data-f="name" data-i="c10h">Неотложная помощь детям</h3><p data-i="c10p">Болит зуб, отекла десна или ребёнок ударился? Напишите, подскажем, когда приехать.</p><span class="price" data-f="price"></span><a class="ask wa" href="#" data-msg="m_c10" data-i="ask">Спросить в WhatsApp →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="podbor">
+  <div class="wrap">
+    <div class="picker rv">
+      <div>
+        <h2 data-i="p_h">Соберём запись за 20 секунд</h2>
+        <p class="lead" data-i="p_p">Отметьте, кто придёт и что беспокоит. Готовое сообщение откроется в WhatsApp, останется нажать «Отправить».</p>
+      </div>
+      <div>
+        <div class="q"><span data-i="q1">Кто придёт?</span><div class="opts" data-q="who">
+          <button data-v="who1" aria-pressed="false" data-i="who1">Ребёнок</button><button data-v="who2" aria-pressed="false" data-i="who2">Взрослый</button><button data-v="who3" aria-pressed="false" data-i="who3">Вся семья</button></div></div>
+        <div class="q"><span data-i="q2">Что нужно?</span><div class="opts" data-q="what">
+          <button data-v="wh1" aria-pressed="false" data-i="wh1" data-row-opt="osmotr">Осмотр</button><button data-v="wh2" aria-pressed="false" data-i="wh2" data-row-opt="chistka">Чистка</button><button data-v="wh3" aria-pressed="false" data-i="wh3">Болит зуб</button><button data-v="wh4" aria-pressed="false" data-i="wh4" data-row-opt="prikus">Прикус</button><button data-v="wh5" aria-pressed="false" data-i="wh5" data-row-opt="adaptaciya">Первый визит ребёнка</button></div></div>
+        <div class="q"><span data-i="q3">Когда удобно?</span><div class="opts" data-q="when">
+          <button data-v="wn1" aria-pressed="false" data-i="wn1">Сегодня</button><button data-v="wn2" aria-pressed="false" data-i="wn2">Завтра</button><button data-v="wn3" aria-pressed="false" data-i="wn3">На этой неделе</button><button data-v="wn4" aria-pressed="false" data-i="wn4">В выходные</button></div></div>
+        <input id="pname" type="text" autocomplete="given-name" placeholder="Как к вам обращаться" data-i-ph="ph_name" aria-label="Имя">
+        <p class="preview" id="preview" aria-live="polite"></p>
+        <a class="btn btn-wa" id="pgo" href="#"><span data-i="b_send">Открыть в WhatsApp</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <h2 class="rv" data-i="st_h">Как записаться</h2>
+    <div class="steps">
+      <div class="rv"><b>1</b><h3 data-i="st1h">Напишите в WhatsApp</h3><p data-i="st1p">Кто придёт и что беспокоит, можно одной фразой.</p></div>
+      <div class="rv"><b>2</b><h3 data-i="st2h">Подберём время</h3><p data-i="st2p">Принимаем каждый день с 10:00 до 20:00.</p></div>
+      <div class="rv"><b>3</b><h3 data-i="st3h">Приходите</h3><p data-i="st3p">ЖК «Монако-2», 1 этаж, вход со двора.</p></div>
+      <div class="rv"><b>4</b><h3 data-i="st4h">Осмотр и план</h3><p data-i="st4p">Врач объяснит, что делать, и назовёт стоимость.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="foto">
+  <div class="wrap">
+    <h2 class="rv" data-i="g_h">Как у нас</h2>
+    <div class="gal">
+      <button class="rv" data-full="img/resepshn.jpg"><img src="img/resepshn.jpg" alt="Ресепшен" data-i-alt="alt_g1" loading="lazy"></button>
+      <button class="rv" data-full="img/kabinet.jpg"><img src="img/kabinet.jpg" alt="Кабинет с креслом и экраном" data-i-alt="alt_g2" loading="lazy"></button>
+      <button class="rv" data-full="img/priyom.jpg"><img src="img/priyom.jpg" alt="Врач на приёме" data-i-alt="alt_g3" loading="lazy"></button>
+      <button class="rv" data-full="img/korol.jpg"><img src="img/korol.jpg" alt="Зуб в короне — символ клиники" data-i-alt="alt_g4" loading="lazy"></button>
+      <button class="rv" data-full="img/detskaya.jpg"><img src="img/detskaya.jpg" alt="Детская зона" data-i-alt="alt_k1" loading="lazy"></button>
+      <button class="rv" data-full="img/multiki.jpg"><img src="img/multiki.jpg" alt="Мультики над креслом" data-i-alt="alt_k2" loading="lazy"></button>
+      <button class="rv" data-full="img/vhod.jpg"><img src="img/vhod.jpg" alt="Вход в клинику" data-i-alt="alt_g5" loading="lazy"></button>
+      <button class="rv" data-full="img/vecher.jpg"><img src="img/vecher.jpg" alt="Вывеска вечером" data-i-alt="alt_g6" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="otzyvy">
+  <div class="wrap">
+    <div class="rev rv">
+      <div class="score">5,0</div>
+      <div><h3 data-i="r_h">55 отзывов в 2ГИС</h3><p data-i="r_p">Нам пишут семьи, которые ходят к нам с детьми и сами. Все отзывы можно прочитать в нашей карточке 2ГИС.</p></div>
+      <a class="btn btn-ghost" href="https://2gis.kz/karaganda/firm/70000001101701922/tab/reviews" target="_blank" rel="noopener" data-i="r_b">Читать отзывы</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <h2 class="rv" data-i="f_h">Вопросы и ответы</h2>
+    <div class="faq">
+      <details class="rv"><summary data-i="f1q">Ребёнок боится стоматолога. Что делать?</summary><p data-i="f1a">Запишите его на адаптационный визит. Малыш знакомится с врачом и кабинетом, смотрит мультик, а лечение начинаем, когда он готов.</p></details>
+      <details class="rv"><summary data-i="f2q">Сколько стоит лечение?</summary><p data-i="f2a">Стоимость зависит от зуба и объёма работы, врач назовёт её после осмотра. Предварительно сориентируем в WhatsApp.</p></details>
+      <details class="rv"><summary data-i="f3q">Как можно оплатить?</summary><p data-i="f3a">Картой, наличными или по QR-коду.</p></details>
+      <details class="rv"><summary data-i="f4q">Снимок делаете на месте?</summary><p data-i="f4a">Да, прицельный снимок зуба делаем прямо в клинике.</p></details>
+      <details class="rv"><summary data-i="f5q">Сколько длится чистка?</summary><p data-i="f5a">Полный комплекс из трёх этапов: 1 час.</p></details>
+      <details class="rv"><summary data-i="f6q">Как нас найти и где оставить машину?</summary><p data-i="f6a">Мкр. Таугуль, 3-я улица, 1/2, ЖК «Монако-2», 1 этаж, вход со двора. Есть пандус. Остановка «Таугуль» в 200 м, рядом парковки.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="kontakty">
+  <div class="wrap cont">
+    <div class="rv">
+      <h2 data-i="ct_h">Ждём вас в Таугуле</h2>
+      <dl>
+        <div><dt data-i="ct1">Адрес</dt><dd data-i="ct1v">Караганда, мкр. Таугуль, 3-я улица, 1/2, ЖК «Монако-2»</dd></div>
+        <div><dt data-i="ct2">Режим работы</dt><dd data-i="ct2v">Каждый день, 10:00–20:00</dd></div>
+      </dl>
+      <div class="links">
+        <a class="btn btn-wa wa" href="#" data-msg="m_main"><span data-i="b_wa">Записаться в WhatsApp</span></a>
+        <a class="btn btn-ghost" href="https://2gis.kz/karaganda/firm/70000001101701922" target="_blank" rel="noopener" data-i="b_map">Маршрут в 2ГИС</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/monacodent/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <img class="rv" src="img/vhod.jpg" alt="Вход в клинику Monaco Dent" data-i-alt="alt_g5" loading="lazy">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Monaco Dent</b>. <span data-i="ft1">стоматология для всей семьи, Караганда</span></div>
+    <div data-i="ft2">Имеются противопоказания, необходима консультация специалиста.</div>
+    <div data-i="demo">Демо-версия сайта, подготовлено Verba</div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-wa wa" href="#" data-msg="m_main"><span data-i="b_wa">Записаться в WhatsApp</span></a></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Фото"><button aria-label="Закрыть">×</button></div>
+
+<script>
+const WA='77003000450';
+const T={
+ru:{},
+kk:{
+demo:'Сайттың демо-нұсқасы, Verba дайындады',n1:'Қызметтер',n2:'Балаларға',n3:'Пікірлер',n4:'Байланыс',b_wa_s:'Жазылу',
+h1a:'Бүкіл отбасыға',h1b:'арналған стоматология',hsub:'Қарағанды, Таугүл ш/а: балалар мен ересектердің тісін емдейміз. Дәрігерлердің тәжірибесі 20 жылдан асады, баланы креслоға алдын ала таныстырамыз — асықпай, қорқынышсыз.',
+b_wa:'WhatsApp арқылы жазылу',b_pick:'Қабылдауды таңдау',t1:'2ГИС-те · 55 пікір',t2b:'Күн сайын',
+tc_b:'Балаларға — қорқынышсыз',tc_p:'Кресло үстінде мультфильм және емдеуге дейін дәрігермен танысу',
+why_h:'Отбасылар неге Monaco Dent-ті таңдайды',w1h:'жыл — дәрігерлер тәжірибесі',w1p:'Емдейді, пломба салады, тістесуді түзетеді, тіс жұлады.',w2h:'2ГИС-те',w2p:'Пациенттердің 55 пікірі — біздің карточкада оқыңыз.',w3h:'күн сайын',w3p:'10:00-ден 20:00-ге дейін, демалыссыз — жұмыстан және мектептен кейін ыңғайлы.',w4h:'келу — және сурет',w4p:'Тістің нысаналы суретін орнында түсіреміз, басқа кабинетке барудың қажеті жоқ.',
+k_h:'Бала қорықпайды — себебі алдымен танысады',k_p:'Наркозға асықпаймыз. Алдымен бейімделу сапары: бала кабинетке үйренеді, ал емдеуді кәдімгі анестезиямен тыныш жүргіземіз.',
+k1:'«Сиқырлы ауамен» және құралдармен ойын түрінде танысады.',k2:'Кресло үстіндегі экраннан сүйікті мультфильмін көреді.',k3:'Дәрігерге үйренеді — емдеу тыныш өтеді.',b_kids:'Баланы танысуға жазу',
+s_h:'Қызметтер',s_p:'Нақты бағаны дәрігер тексеруден кейін айтады. WhatsApp-қа жазыңыз — жауап береміз.',tg_all:'Балалар мен ересектерге',tg_kid:'Балаларға',ask:'WhatsApp-та сұрау →',
+c1h:'Тексеру және кеңес',c1p:'Дәрігер тістерді қарап, нені және қандай ретпен емдеу керегін түсіндіреді.',c2h:'3 кезеңді кәсіби тазалау',c2p:'Ультрадыбыс тас кетіреді, Air Flow — кофе мен шай дағын, жылтырату кіреукені тегістейді. Толық кешен — 1 сағатта.',c3h:'Кариесті емдеу',c3p:'Сүт және тұрақты тістердегі кариесті емдейміз.',c4h:'Сүт тістерін емдеу',c4pr:'15 000 ₸-ден',c4p:'Ұқыпты, ойын түрінде, заманауи анестезиямен.',c5h:'Бейімделу сапары',c5p:'Емдеуге дейін кабинетпен және дәрігермен танысу — қорқатын балаларға.',c6h:'Тістесуді түзету',c6p:'Жүйені сізге қарай таңдап, орнатудан нәтижеге дейін әр кезеңде қасыңызда боламыз.',c7h:'Балалар ортодонты',c7p:'Тістер мен жақтың өсуін бақылап, тістесуді уақытында түзетеді.',c8h:'Балалар стоматолог-хирургы',c8p:'Сүт тісі тұрақты тіске кедергі келтірсе немесе өзі түспесе.',c9h:'Тістің нысаналы суреті',c9p:'Келген кезде орнында түсіреміз.',c10h:'Балаларға шұғыл көмек',c10p:'Тіс ауырса, қызыл иек ісінсе немесе бала соғылып қалса — жазыңыз, қашан келу керегін айтамыз.',
+p_h:'Жазылуды 20 секундта жинаймыз',p_p:'Кім келетінін және не мазалайтынын белгілеңіз. Дайын хабарлама WhatsApp-та ашылады — «Жіберу» түймесін басу ғана қалады.',q1:'Кім келеді?',who1:'Бала',who2:'Ересек',who3:'Бүкіл отбасы',q2:'Не керек?',wh1:'Тексеру',wh2:'Тазалау',wh3:'Тіс ауырады',wh4:'Тістесу',wh5:'Баланың алғашқы сапары',q3:'Қашан ыңғайлы?',wn1:'Бүгін',wn2:'Ертең',wn3:'Осы аптада',wn4:'Демалыс күндері',ph_name:'Сізге қалай жүгінейік',b_send:'WhatsApp-та ашу',
+st_h:'Қалай жазылуға болады',st1h:'WhatsApp-қа жазыңыз',st1p:'Кім келеді және не мазалайды — бір сөйлеммен болады.',st2h:'Уақыт таңдаймыз',st2p:'Күн сайын 10:00-ден 20:00-ге дейін қабылдаймыз.',st3h:'Келіңіз',st3p:'«Монако-2» ТК, 1 қабат, кіреберіс аулада.',st4h:'Тексеру және жоспар',st4p:'Дәрігер не істеу керегін түсіндіріп, бағасын айтады.',
+g_h:'Бізде қалай',r_h:'2ГИС-те 55 пікір',r_p:'Бізге балаларымен және өздері келетін отбасылар жазады. Барлық пікірлер — 2ГИС карточкамызда ашық.',r_b:'Пікірлерді оқу',
+f_h:'Сұрақтар мен жауаптар',f1q:'Бала стоматологтан қорқады. Не істеу керек?',f1a:'Оны бейімделу сапарына жазыңыз. Бала дәрігермен және кабинетпен танысады, мультфильм көреді — ол дайын болғанда емдеуді бастаймыз.',f2q:'Емдеу қанша тұрады?',f2a:'Баға тіске және жұмыс көлеміне байланысты — дәрігер тексеруден кейін айтады. WhatsApp-та алдын ала бағыт береміз.',f3q:'Қалай төлеуге болады?',f3a:'Картамен, қолма-қол немесе QR-код арқылы.',f4q:'Суретті орнында түсіресіздер ме?',f4a:'Иә, тістің нысаналы суретін клиниканың өзінде түсіреміз.',f5q:'Тазалау қанша уақыт алады?',f5a:'Үш кезеңнен тұратын толық кешен — 1 сағат.',f6q:'Бізді қалай табуға және көлікті қайда қоюға болады?',f6a:'Таугүл ш/а, 3-көше, 1/2, «Монако-2» ТК, 1 қабат, кіреберіс аулада. Пандус бар. «Таугүл» аялдамасы — 200 м жерде, жанында тұрақтар бар.',
+ct_h:'Сізді Таугүлде күтеміз',ct1:'Мекенжай',ct1v:'Қарағанды, Таугүл ш/а, 3-көше, 1/2, «Монако-2» ТК',ct2:'Жұмыс уақыты',ct2v:'Күн сайын, 10:00–20:00',b_map:'2ГИС-те бағыт',
+ft1:'бүкіл отбасыға арналған стоматология, Қарағанды',ft2:'Қарсы көрсетілімдері бар, маман кеңесі қажет.',
+alt_hero:'Monaco Dent клиникасының логотипі бар қабылдау орны',alt_k1:'Қабырғасында суреттері бар балалар күту аймағы',alt_k2:'Кабинет: кресло үстінде мультфильм экраны',alt_g1:'Қабылдау орны',alt_g2:'Креслосы мен экраны бар кабинет',alt_g3:'Қабылдаудағы дәрігер',alt_g4:'Тәждегі тіс — клиника белгісі',alt_g5:'Клиникаға кіреберіс',alt_g6:'Кешкі маңдайша',
+m_main:'Сәлеметсіз бе! Monaco Dent-ке жазылғым келеді.',m_kids:'Сәлеметсіз бе! Баланы бейімделу сапарына жазғым келеді.',m_ask:'Сәлеметсіз бе! Қызмет туралы сұрағым бар: ',m_name:'Атым: ',m_who:'Кім келеді: ',m_what:'Не керек: ',m_when:'Қашан ыңғайлы: ',m_hello:'Сәлеметсіз бе! Monaco Dent-ке жазылғым келеді.'
+},
+en:{
+demo:'Demo version of the website, prepared by Verba',n1:'Services',n2:'For kids',n3:'Reviews',n4:'Contacts',b_wa_s:'Book',
+h1a:'Dentistry for',h1b:'the whole family',hsub:'We treat children and adults in Karaganda, Taugul district. Our dentists have over 20 years of experience, and kids get to know the chair first — no rush, no fear.',
+b_wa:'Book on WhatsApp',b_pick:'Plan your visit',t1:'on 2GIS · 55 reviews',t2b:'Every day',
+tc_b:'Kids — without fear',tc_p:'Cartoons above the chair and meeting the dentist before treatment',
+why_h:'Why families choose Monaco Dent',w1h:'years of experience',w1p:'Fillings, treatment, bite correction and extractions.',w2h:'on 2GIS',w2p:'55 patient reviews — read them on our 2GIS page.',w3h:'every day',w3p:'From 10:00 to 20:00, no days off — easy after work or school.',w4h:'visit — with an X-ray',w4p:'We take a targeted dental X-ray on site, no need to go elsewhere.',
+k_h:'Kids aren’t scared — because they meet us first',k_p:'We don’t rush to general anaesthesia. First comes an adaptation visit: the child gets used to the room, then we treat calmly with regular local anaesthesia.',
+k1:'Plays with the “magic air” and the instruments.',k2:'Watches a favourite cartoon on the screen above the chair.',k3:'Gets used to the dentist — and treatment goes calmly.',b_kids:'Book a get-to-know visit',
+s_h:'Services',s_p:'The dentist gives the exact price after the check-up. Ask us on WhatsApp.',tg_all:'Kids and adults',tg_kid:'Kids',ask:'Ask on WhatsApp →',
+c1h:'Check-up and consultation',c1p:'The dentist examines your teeth and explains what to treat and in what order.',c2h:'3-step professional cleaning',c2p:'Ultrasound removes tartar, Air Flow removes coffee and tea stains, polishing smooths the enamel. The full set takes 1 hour.',c3h:'Cavity treatment',c3p:'We treat cavities in baby and permanent teeth.',c4h:'Baby teeth treatment',c4pr:'from 15,000 ₸',c4p:'Gentle, playful, with modern anaesthesia.',c5h:'Adaptation visit',c5p:'Meeting the room and the dentist before treatment — for anxious kids.',c6h:'Bite correction',c6p:'We choose the system for you and guide you at every step, from fitting to result.',c7h:'Children’s orthodontist',c7p:'Watches how teeth and jaw grow and corrects the bite in time.',c8h:'Children’s oral surgeon',c8p:'When a baby tooth blocks a permanent one or won’t fall out.',c9h:'Targeted dental X-ray',c9p:'Taken on site during your visit.',c10h:'Urgent care for kids',c10p:'Toothache, swollen gum or an injury — message us and we’ll tell you when to come.',
+p_h:'Book in 20 seconds',p_p:'Tick who is coming and what you need. A ready message opens in WhatsApp — just press Send.',q1:'Who is coming?',who1:'Child',who2:'Adult',who3:'Whole family',q2:'What do you need?',wh1:'Check-up',wh2:'Cleaning',wh3:'Toothache',wh4:'Bite',wh5:'Child’s first visit',q3:'When suits you?',wn1:'Today',wn2:'Tomorrow',wn3:'This week',wn4:'Weekend',ph_name:'Your name',b_send:'Open in WhatsApp',
+st_h:'How to book',st1h:'Message us on WhatsApp',st1p:'Who is coming and what bothers you — one line is enough.',st2h:'We pick a time',st2p:'Open every day from 10:00 to 20:00.',st3h:'Come in',st3p:'Monaco-2 residential complex, ground floor, entrance from the courtyard.',st4h:'Check-up and plan',st4p:'The dentist explains the plan and the price.',
+g_h:'Inside the clinic',r_h:'55 reviews on 2GIS',r_p:'Families who come with their kids and on their own write to us. All reviews are open on our 2GIS page.',r_b:'Read reviews',
+f_h:'Questions and answers',f1q:'My child is afraid of the dentist. What can we do?',f1a:'Book an adaptation visit. Your child meets the dentist, sees the room and watches a cartoon — we start treatment when they are ready.',f2q:'How much does treatment cost?',f2a:'It depends on the tooth and the work needed — the dentist will tell you after the check-up. We can give a first idea on WhatsApp.',f3q:'How can I pay?',f3a:'By card, cash or QR code.',f4q:'Do you take X-rays on site?',f4a:'Yes, targeted dental X-rays are taken right in the clinic.',f5q:'How long does cleaning take?',f5a:'The full three-step set takes 1 hour.',f6q:'How do I find you and where can I park?',f6a:'Taugul district, 3rd street, 1/2, Monaco-2 complex, ground floor, entrance from the courtyard. Ramp available. Taugul bus stop is 200 m away, parking nearby.',
+ct_h:'See you in Taugul',ct1:'Address',ct1v:'Karaganda, Taugul district, 3rd street, 1/2, Monaco-2 complex',ct2:'Opening hours',ct2v:'Every day, 10:00–20:00',b_map:'Directions on 2GIS',
+ft1:'dentistry for the whole family, Karaganda',ft2:'Contraindications apply; consult a specialist.',
+alt_hero:'Monaco Dent reception with the clinic logo',alt_k1:'Kids’ waiting area with wall drawings',alt_k2:'Treatment room with a cartoon screen above the chair',alt_g1:'Reception',alt_g2:'Treatment room with chair and screen',alt_g3:'Dentist at work',alt_g4:'Crowned tooth — the clinic’s symbol',alt_g5:'Clinic entrance',alt_g6:'Sign in the evening',
+m_main:'Hello! I would like to book at Monaco Dent.',m_kids:'Hello! I would like to book an adaptation visit for my child.',m_ask:'Hello! I have a question about: ',m_name:'Name: ',m_who:'Who: ',m_what:'Need: ',m_when:'When: ',m_hello:'Hello! I would like to book at Monaco Dent.'
+}};
+const RU_MSG={m_main:'Здравствуйте! Хочу записаться в Monaco Dent.',m_kids:'Здравствуйте! Хочу записать ребёнка на адаптационный визит.',m_ask:'Здравствуйте! Хочу спросить про услугу: ',m_name:'Меня зовут: ',m_who:'Кто придёт: ',m_what:'Что нужно: ',m_when:'Когда удобно: ',m_hello:'Здравствуйте! Хочу записаться в Monaco Dent.'};
+/* collect RU originals */
+document.querySelectorAll('[data-i]').forEach(e=>{T.ru[e.dataset.i]=e.innerHTML});
+document.querySelectorAll('[data-i-alt]').forEach(e=>{T.ru[e.dataset.iAlt]=T.ru[e.dataset.iAlt]||e.alt});
+document.querySelectorAll('[data-i-ph]').forEach(e=>{T.ru[e.dataset.iPh]=e.placeholder});
+Object.assign(T.ru,RU_MSG);
+let L='ru';
+const t=k=>(T[L]&&T[L][k]!=null)?T[L][k]:T.ru[k];
+const strip=s=>{const d=document.createElement('div');d.innerHTML=s;return d.textContent.trim()};
+function wa(text){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(text)}
+function setLang(l){L=l;document.documentElement.lang=l==='kk'?'kk':l;
+  document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;if(k in (T[l]||{})||l==='ru')e.innerHTML=t(k)});
+  document.querySelectorAll('[data-i-alt]').forEach(e=>e.alt=t(e.dataset.iAlt));
+  document.querySelectorAll('[data-i-ph]').forEach(e=>e.placeholder=t(e.dataset.iPh));
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  try{localStorage.setItem('md_lang',l)}catch(e){}
+  links();upd();}
+function links(){document.querySelectorAll('a.wa').forEach(a=>{const m=a.dataset.msg;let txt;
+  if(/^m_c\d+$/.test(m)){const h=a.closest('.card').querySelector('h3');txt=t('m_ask')+h.textContent.trim()}else txt=t(m);
+  a.href=wa(txt);a.target='_blank';a.rel='noopener'})}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+/* picker */
+const sel={};
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  const q=g.dataset.q, on=b.getAttribute('aria-pressed')!=='true';
+  g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
+  if(on){b.setAttribute('aria-pressed','true');sel[q]=b.dataset.v}else delete sel[q];upd()}));
+const pname=document.getElementById('pname');pname.addEventListener('input',upd);
+function msg(){const p=[t('m_hello')];const n=pname.value.trim();if(n)p.push(t('m_name')+n);
+  if(sel.who)p.push(t('m_who')+strip(t(sel.who)));if(sel.what)p.push(t('m_what')+strip(t(sel.what)));if(sel.when)p.push(t('m_when')+strip(t(sel.when)));return p.join('\n')}
+function upd(){const m=msg();document.getElementById('preview').textContent=m.replace(/\n/g,' · ');const g=document.getElementById('pgo');g.href=wa(m);g.target='_blank';g.rel='noopener'}
+/* gallery */
+const lb=document.getElementById('lb');
+const lbi=new Image();lb.appendChild(lbi);
+document.querySelectorAll('.gal button').forEach(b=>b.onclick=()=>{lbi.src=b.dataset.full;lbi.alt=b.querySelector('img').alt;lb.classList.add('on');lb.querySelector('button').focus()});
+lb.onclick=e=>{if(e.target!==lbi)lb.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+/* reveal */
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12}):null;
+document.querySelectorAll('.rv').forEach(e=>io?io.observe(e):e.classList.add('in'));
+/* hero parallax */
+const hi=document.getElementById('heroimg');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('scroll',()=>{const y=Math.min(scrollY,600);hi.style.transform='scale(1.06) translateY('+(y*0.05)+'px)'},{passive:true})}
+let start='ru';try{start=localStorage.getItem('md_lang')||'ru'}catch(e){}
+setLang(start);
+/* prices in sheet: card name changes → WhatsApp question uses new name */
+window.onSheet=function(){links()};
+</script>
+<script>
+/* ЦЕНЫ И УСЛУГИ ИЗ GOOGLE ТАБЛИЦЫ ВЛАДЕЛЬЦА (Verba, Z-584). Универсальный загрузчик.
+   Таблица: Раздел | Код (не менять) | Название | Цена | Цена 2 | Показывать (да/нет).
+   Разметка: контейнер строки  data-row="КОД"
+             внутри            data-f="name" / data-f="price" / data-f="price2"
+             пункты подбора    data-row-opt="КОД"  (прячутся вместе с карточкой)
+   Пустая ячейка — остаётся текст страницы. Таблица недоступна — остаётся страница как есть.
+   Особое (калькуляторы, цены в текстах) — window.onSheet(rows) на сайте. */
+(function(){
+var ID='1ZaLs5U6xvzNiX7zbiNIpdzJlpV3gXVlRcSjFHUUrMuY';
+if(!ID||ID.indexOf('__')===0)return;
+function csv(t){var rows=[],r=[],f='',q=false;for(var i=0;i<t.length;i++){var c=t[i];
+  if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!='\r')f+=c}
+  if(f||r.length){r.push(f);rows.push(r)}return rows}
+function lang(){var l=(document.documentElement.lang||'ru').slice(0,2);return l==='en'?'en':'ru'}
+function money(v){v=String(v||'').trim();if(!v)return null;
+  var L=(document.documentElement.lang||'ru').slice(0,2);
+  var t=v.replace(/\d(?:[\d\s\u00a0]*\d)?/g,function(m){var n=parseInt(m.replace(/\D/g,''),10);
+    return L==='en'?n.toLocaleString('en-US'):n.toLocaleString('ru-RU').replace(/\s/g,' ')})
+   .replace(/\s*(₸|тг|тенге)?\s*$/i,'');
+  if(/₸|тг|тенге/i.test(v)||/\d\s*$/.test(v))t+=' ₸';
+  return t.replace(/^(от|до)\s+(.*)$/i,function(m,w,x){w=w.toLowerCase();
+    if(L==='en')return (w==='от'?'from ':'up to ')+x;
+    if(L==='kk')return x+(w==='от'?'-ден':'-ге дейін');
+    return w+' '+x})}
+var ROWS=null;
+/* поля только своей строки — вложенные data-row не задеваем */
+function own(el,f){return Array.prototype.filter.call(el.querySelectorAll('[data-f='+f+']'),function(n){return n.closest('[data-row]')===el})}
+function apply(){if(!ROWS)return;ROWS.forEach(function(x){
+  document.querySelectorAll('[data-row="'+x.kod+'"]').forEach(function(el){
+    el.style.display=x.on?'':'none';
+    if(x.name&&(document.documentElement.lang||'ru').slice(0,2)==='ru')own(el,'name').forEach(function(n){n.textContent=x.name});
+    var p=money(x.price),p2=money(x.price2);
+    if(p)own(el,'price').forEach(function(n){n.textContent=p});
+    if(p2)own(el,'price2').forEach(function(n){n.textContent=p2});});
+  document.querySelectorAll('[data-row-opt="'+x.kod+'"]').forEach(function(o){o.style.display=x.on?'':'none'});});
+  if(typeof window.onSheet==='function')try{window.onSheet(ROWS)}catch(e){}}
+fetch('https://docs.google.com/spreadsheets/d/'+ID+'/export?format=csv',{cache:'no-store'}) /* export, не gviz: gviz теряет «от 15000» среди чисел */
+ .then(function(r){return r.ok?r.text():Promise.reject()}).then(function(t){
+  ROWS=csv(t).slice(1).filter(function(r){return r[1]&&r[1].trim()}).map(function(r){return{
+    razdel:(r[0]||'').trim(),kod:r[1].trim().toLowerCase(),name:(r[2]||'').trim(),price:r[3],price2:r[4],
+    on:!/^\s*(нет|no|жоқ|0)\s*$/i.test(r[5]||'')}});
+  window.SHEET_ROWS=ROWS;apply();
+  /* после смены языка — применить снова */
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ }).catch(function(){});
+})();
+</script>
+
+</body>
+</html>
